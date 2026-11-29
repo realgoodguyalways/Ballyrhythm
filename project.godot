@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Ballyrhythm"
-run/main_scene="uid://bwpt3padnsn5e"
+run/main_scene="uid://dw8ritmvcdrgb"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

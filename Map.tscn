@@ -1,3 +1,4 @@
 [gd_scene format=3 uid="uid://bwpt3padnsn5e"]
 
 [node name="Node2D" type="Node2D" unique_id=2073299866]
+scale = Vector2(1, 0.992)

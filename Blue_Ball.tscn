@@ -1,3 +1,26 @@
 [gd_scene format=3 uid="uid://b0gfoqhjatjpg"]
 
+[ext_resource type="Texture2D" uid="uid://djg3tny40l077" path="res://pixil-frame-0 (5).png" id="1_8ur0g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2a6dy"]
+size = Vector2(3, 15)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2a6dy"]
+radius = 4.2828684
+
 [node name="Node2D" type="Node2D" unique_id=1240841206]
+
+[node name="Blue_Ball" type="Area2D" parent="." unique_id=643395933]
+scale = Vector2(8, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Blue_Ball" unique_id=568449564]
+texture = ExtResource("1_8ur0g")
+
+[node name="line" type="CollisionShape2D" parent="Blue_Ball" unique_id=2050377307]
+position = Vector2(1.5, -3.5)
+shape = SubResource("RectangleShape2D_2a6dy")
+
+[node name="ball" type="CollisionShape2D" parent="Blue_Ball" unique_id=676426353]
+position = Vector2(1.5, -3.5)
+scale = Vector2(1.255, 1.115)
+shape = SubResource("CircleShape2D_2a6dy")

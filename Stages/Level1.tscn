@@ -1,3 +1,63 @@
 [gd_scene format=3 uid="uid://dw8ritmvcdrgb"]
 
+[ext_resource type="Script" uid="uid://bks7pjnmc8oy4" path="res://Stages/level_1.gd" id="1_2ojq6"]
+
+[sub_resource type="Gradient" id="Gradient_mwuyx"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_1ht2i"]
+gradient = SubResource("Gradient_mwuyx")
+fill_to = Vector2(0.013043478, 0.008695652)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2a6dy"]
+size = Vector2(92.85712, 73.71794)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2vkit"]
+size = Vector2(97.5, 72.42857)
+
 [node name="Node2D" type="Node2D" unique_id=1419924253]
+script = ExtResource("1_2ojq6")
+metadata/_edit_horizontal_guides_ = [324.0]
+metadata/_edit_vertical_guides_ = [576.0]
+
+[node name="Scene" type="CharacterBody2D" parent="." unique_id=188337233]
+position = Vector2(576, 324)
+
+[node name="Sprite2D" type="Sprite2D" parent="Scene" unique_id=198789429]
+scale = Vector2(18.48, 10.079998)
+texture = SubResource("GradientTexture2D_1ht2i")
+offset = Vector2(-0.7, 0)
+
+[node name="bigRectangle" type="CollisionShape2D" parent="Scene" unique_id=88819037]
+scale = Vector2(11, 7.5)
+shape = SubResource("RectangleShape2D_2a6dy")
+
+[node name="Polygon2D" type="Polygon2D" parent="Scene/bigRectangle" unique_id=1752267642]
+color = Color(0.37036446, 0.3703645, 0.37036446, 1)
+polygon = PackedVector2Array(-46.45454, -36.93333, 46.454544, -36.93333, 46.454544, 36.933334, -46.45454, 36.933334, -46.45454, -36.799995)
+
+[node name="smallRectangle" type="CollisionShape2D" parent="Scene" unique_id=858211997]
+scale = Vector2(10, 7)
+shape = SubResource("RectangleShape2D_2vkit")
+
+[node name="Polygon2D" type="Polygon2D" parent="Scene/smallRectangle" unique_id=1879827380]
+polygon = PackedVector2Array(-48.800003, -36.285717, 48.8, -36.285717, 48.8, 36.285717, -48.800003, 36.285717)
+
+[node name="topLeft" type="Polygon2D" parent="Scene" unique_id=7799748]
+position = Vector2(83.03884, 0)
+scale = Vector2(1.1441646, 1)
+polygon = PackedVector2Array(-576, -325, -139, -325, -139, -200.2765, -139, -73, -576, -73)
+
+[node name="topRight" type="Polygon2D" parent="Scene" unique_id=586021148]
+position = Vector2(735.99994, 0)
+scale = Vector2(1.144, 1)
+polygon = PackedVector2Array(-576, -325, -139, -325, -139, -73, -576, -75)
+
+[node name="bottomRight" type="Polygon2D" parent="Scene" unique_id=1482699386]
+position = Vector2(732.2219, 397)
+scale = Vector2(1.144, 1)
+polygon = PackedVector2Array(-576, -325, -139, -325, -139, -73, -576, -75)
+
+[node name="bottomLeft" type="Polygon2D" parent="Scene" unique_id=1404414537]
+position = Vector2(83.39, 397)
+scale = Vector2(1.144, 1)
+polygon = PackedVector2Array(-576, -326, -139, -326, -139, -73, -576, -75)
