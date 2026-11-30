@@ -34,6 +34,9 @@ func _moveBall(delta: float) -> void:
 			ball.position.y -= speed * delta
 		else:
 			ball.position.y += speed * delta
+		
+		ball.scale.x += 1 * delta
+		ball.scale.y += 1 * delta
 
 
 func _spawnBalls() -> void:
@@ -43,4 +46,10 @@ func _spawnBalls() -> void:
 	var direction = directions.pick_random()
 	currentDirs.append(direction)
 	newBall.position = place
+	if direction == "up" or direction == "down":
+		newBall.rotation = 1.5708
+	
+	newBall.scale.x = 0.001
+	newBall.scale.y = 0.001
+	
 	add_child(newBall)

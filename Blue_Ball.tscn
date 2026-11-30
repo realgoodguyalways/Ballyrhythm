@@ -11,6 +11,7 @@ radius = 4.2828684
 [node name="Node2D" type="Node2D" unique_id=1240841206]
 
 [node name="Blue_Ball" type="Area2D" parent="." unique_id=643395933]
+position = Vector2(-12, 28)
 scale = Vector2(8, 8)
 
 [node name="Sprite2D" type="Sprite2D" parent="Blue_Ball" unique_id=568449564]
