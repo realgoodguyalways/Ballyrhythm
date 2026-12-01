@@ -25,18 +25,27 @@ func _moveBall(delta: float) -> void:
 	for i in range(currentBalls.size()):
 		var ball = currentBalls[i]
 		var dir = currentDirs[i]
+		var currentDist = 0
 		
 		if dir == "left":
 			ball.position.x -= speed * delta
+			currentDist = place.x - ball.position.x
 		elif dir == "right":
 			ball.position.x += speed * delta
+			currentDist =  ball.position.x - place.x
 		elif dir == "up":
 			ball.position.y -= speed * delta
+			currentDist = place.y - ball.position.y
 		else:
 			ball.position.y += speed * delta
+			currentDist =  ball.position.y - place.y
 		
-		ball.scale.x += 1 * delta
-		ball.scale.y += 1 * delta
+		var percent = clamp(currentDist/220, 0, 1)
+		var ballSize = lerp(0.1, 1.0, percent)
+		
+		ball.scale.x = ballSize
+		ball.scale.y = ballSize
+		
 
 
 func _spawnBalls() -> void:
